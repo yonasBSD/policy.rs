@@ -198,7 +198,7 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - name: OpenBSD
-        uses: vmactions/openbsd-vm@91dde72a27bb93050206c6f7d731c9775aa58325 # v1.2.7
+        uses: vmactions/openbsd-vm@1b3abab185a0d0d3a34c815f6ffec3de8566030b # v1.2.7
         with:
           usesh: true
           sync: rsync
