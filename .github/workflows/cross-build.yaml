@@ -256,7 +256,7 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - name: NetBSD
-        uses: vmactions/netbsd-vm@5957cf330aef2e6ddc63c604364c99ce2e02b91d # 1.5.3
+        uses: vmactions/netbsd-vm@21339cf88be0feed8dbf0021713e38f0af80efb0 # 1.5.5
         with:
           usesh: true
           sync: rsync
